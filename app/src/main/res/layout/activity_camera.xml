@@ -37,15 +37,14 @@
 
     <Button
         android:id="@+id/btnCapture"
-        android:layout_width="80dp"
-        android:layout_height="80dp"
+        android:layout_width="143dp"
+        android:layout_height="139dp"
         android:layout_alignParentBottom="true"
-        android:layout_centerHorizontal="true"
-        android:layout_marginBottom="40dp"
+        android:layout_marginBottom="58dp"
         android:background="@drawable/rounded_button"
         android:text="📸"
-        android:textSize="40sp"
         android:textColor="@android:color/white"
+        android:textSize="40sp"
         app:backgroundTint="@null" />
 
 </RelativeLayout>
