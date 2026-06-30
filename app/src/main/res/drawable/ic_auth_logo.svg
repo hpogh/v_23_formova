@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+    <!-- Круглый фон -->
+    <circle cx="100" cy="100" r="90" fill="#E8EAF6" stroke="#1A237E" stroke-width="3"/>
+
+    <!-- Иконка пользователя -->
+    <circle cx="100" cy="75" r="30" fill="#1A237E"/>
+    <circle cx="100" cy="170" r="50" fill="#1A237E"/>
+
+    <!-- Внутренний круг для эффекта -->
+    <circle cx="100" cy="75" r="28" fill="#7B1FA2"/>
+    <circle cx="100" cy="168" r="48" fill="#7B1FA2"/>
+
+    <!-- Буква A (логотип) -->
+    <text x="100" y="110" text-anchor="middle" font-family="Arial" font-size="40" font-weight="bold" fill="#FFFFFF">A</text>
+</svg>

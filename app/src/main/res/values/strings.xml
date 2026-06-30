@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">formova_23</string>
+    <string name="auth_title">Auth service</string>
+    <string name="history_title">История</string>
+    <string name="user_profile_title">User profile</string>
+    <string name="camera_title">Камера</string>
+    <string name="login_hint">Роман!</string>
+    <string name="password_hint">Пароль</string>
+    <string name="login_button">Авторизоваться</string>
+    <string name="register_button">Зарегистрироваться</string>
+    <string name="hello">Привет, Роман!</string>
+    <string name="ad_text">Флагманская рекламная концепция банка «ВТБ – это классная»</string>
+    <string name="date_text">22 декабря, в 11:20</string>
+    <string name="reset_button">Сбросить настройки</string>
+    <string name="history_location">Отображать мое месторождение</string>
+    <string name="history_launch">Уведомлять меня о новом запуске</string>
+    <string name="history_news">Отображать последние новости</string>
+    <string name="history_label">История</string>
+    <string name="tab_start">Начало</string>
+    <string name="tab_portrait">Портрет</string>
+    <string name="tab_photo">фото</string>
+    <string name="tab_video">видео</string>
+    <string name="tab_more">Ещё</string>
+</resources>
